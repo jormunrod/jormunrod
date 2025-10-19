@@ -5,8 +5,8 @@
 <hr>
 
 <pre>
-  🎓 Studying Software Engineering at Seville University.
-  📝 I have a strong interest in Data Science.
+  🎓 Software Engineer based in Seville.
+  💡 Focused on building reliable and efficient software.
 </pre>
 <hr>
 
