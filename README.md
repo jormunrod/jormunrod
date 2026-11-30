@@ -5,7 +5,7 @@
 <hr>
 
 <pre>
-  🎓 Software Engineer based in Seville.
+  💻 Software Engineer based in Spain.
   💡 Focused on building reliable and efficient software.
 </pre>
 <hr>
